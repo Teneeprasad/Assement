@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F62D5AA5-B301-44C0-AF37-9E527B35DEE1}|src\\OT.Assessment.App\\OT.Assessment.App.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.app\\controllers\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62D5AA5-B301-44C0-AF37-9E527B35DEE1}|src\\OT.Assessment.App\\OT.Assessment.App.csproj|solutionrelative:src\\ot.assessment.app\\controllers\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62D5AA5-B301-44C0-AF37-9E527B35DEE1}|src\\OT.Assessment.App\\OT.Assessment.App.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.app\\dtos\\topspenderresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62D5AA5-B301-44C0-AF37-9E527B35DEE1}|src\\OT.Assessment.App\\OT.Assessment.App.csproj|solutionrelative:src\\ot.assessment.app\\dtos\\topspenderresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62D5AA5-B301-44C0-AF37-9E527B35DEE1}|src\\OT.Assessment.App\\OT.Assessment.App.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.app\\dtos\\casinowagerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62D5AA5-B301-44C0-AF37-9E527B35DEE1}|src\\OT.Assessment.App\\OT.Assessment.App.csproj|solutionrelative:src\\ot.assessment.app\\dtos\\casinowagerresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F4BBFE-CE04-46CE-8A30-1BA14AFF093A}|src\\OT.Assessment.Consumer\\OT.Assessment.Consumer.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.consumer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A6F4BBFE-CE04-46CE-8A30-1BA14AFF093A}|src\\OT.Assessment.Consumer\\OT.Assessment.Consumer.csproj|solutionrelative:src\\ot.assessment.consumer\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F4BBFE-CE04-46CE-8A30-1BA14AFF093A}|src\\OT.Assessment.Consumer\\OT.Assessment.Consumer.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.consumer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F4BBFE-CE04-46CE-8A30-1BA14AFF093A}|src\\OT.Assessment.Consumer\\OT.Assessment.Consumer.csproj|solutionrelative:src\\ot.assessment.consumer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F4BBFE-CE04-46CE-8A30-1BA14AFF093A}|src\\OT.Assessment.Consumer\\OT.Assessment.Consumer.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.consumer\\services\\casinowagerbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F4BBFE-CE04-46CE-8A30-1BA14AFF093A}|src\\OT.Assessment.Consumer\\OT.Assessment.Consumer.csproj|solutionrelative:src\\ot.assessment.consumer\\services\\casinowagerbackgroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F4BBFE-CE04-46CE-8A30-1BA14AFF093A}|src\\OT.Assessment.Consumer\\OT.Assessment.Consumer.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.consumer\\services\\wagermessageprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F4BBFE-CE04-46CE-8A30-1BA14AFF093A}|src\\OT.Assessment.Consumer\\OT.Assessment.Consumer.csproj|solutionrelative:src\\ot.assessment.consumer\\services\\wagermessageprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50EC590F-EC93-403C-B3A6-D0E5044371E6}|src\\OT.Assessment.Infrastructure\\OT.Assessment.Infrastructure.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.infrastructure\\contracts\\casinowagermessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50EC590F-EC93-403C-B3A6-D0E5044371E6}|src\\OT.Assessment.Infrastructure\\OT.Assessment.Infrastructure.csproj|solutionrelative:src\\ot.assessment.infrastructure\\contracts\\casinowagermessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6F4BBFE-CE04-46CE-8A30-1BA14AFF093A}|src\\OT.Assessment.Consumer\\OT.Assessment.Consumer.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.consumer\\services\\casinowagerconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6F4BBFE-CE04-46CE-8A30-1BA14AFF093A}|src\\OT.Assessment.Consumer\\OT.Assessment.Consumer.csproj|solutionrelative:src\\ot.assessment.consumer\\services\\casinowagerconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62D5AA5-B301-44C0-AF37-9E527B35DEE1}|src\\OT.Assessment.App\\OT.Assessment.App.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62D5AA5-B301-44C0-AF37-9E527B35DEE1}|src\\OT.Assessment.App\\OT.Assessment.App.csproj|solutionrelative:src\\ot.assessment.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62D5AA5-B301-44C0-AF37-9E527B35DEE1}|src\\OT.Assessment.App\\OT.Assessment.App.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.app\\messaging\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62D5AA5-B301-44C0-AF37-9E527B35DEE1}|src\\OT.Assessment.App\\OT.Assessment.App.csproj|solutionrelative:src\\ot.assessment.app\\messaging\\rabbitmqpublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62D5AA5-B301-44C0-AF37-9E527B35DEE1}|src\\OT.Assessment.App\\OT.Assessment.App.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.app\\dtos\\casinowagerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62D5AA5-B301-44C0-AF37-9E527B35DEE1}|src\\OT.Assessment.App\\OT.Assessment.App.csproj|solutionrelative:src\\ot.assessment.app\\dtos\\casinowagerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50EC590F-EC93-403C-B3A6-D0E5044371E6}|src\\OT.Assessment.Infrastructure\\OT.Assessment.Infrastructure.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.infrastructure\\data\\assessmentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50EC590F-EC93-403C-B3A6-D0E5044371E6}|src\\OT.Assessment.Infrastructure\\OT.Assessment.Infrastructure.csproj|solutionrelative:src\\ot.assessment.infrastructure\\data\\assessmentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50EC590F-EC93-403C-B3A6-D0E5044371E6}|src\\OT.Assessment.Infrastructure\\OT.Assessment.Infrastructure.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.infrastructure\\entities\\casinowager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50EC590F-EC93-403C-B3A6-D0E5044371E6}|src\\OT.Assessment.Infrastructure\\OT.Assessment.Infrastructure.csproj|solutionrelative:src\\ot.assessment.infrastructure\\entities\\casinowager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50EC590F-EC93-403C-B3A6-D0E5044371E6}|src\\OT.Assessment.Infrastructure\\OT.Assessment.Infrastructure.csproj|c:\\projects_teneeprasad_raut\\ot-backend-assessment\\src\\ot.assessment.infrastructure\\entities\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50EC590F-EC93-403C-B3A6-D0E5044371E6}|src\\OT.Assessment.Infrastructure\\OT.Assessment.Infrastructure.csproj|solutionrelative:src\\ot.assessment.infrastructure\\entities\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CasinoWagerResponse.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.App\\DTOs\\CasinoWagerResponse.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.App\\DTOs\\CasinoWagerResponse.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.App\\DTOs\\CasinoWagerResponse.cs",
+              "RelativeToolTip": "src\\OT.Assessment.App\\DTOs\\CasinoWagerResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:47:45.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Consumer\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.Consumer\\appsettings.json",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Consumer\\appsettings.json",
+              "RelativeToolTip": "src\\OT.Assessment.Consumer\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-26T17:46:58.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Consumer\\Program.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.Consumer\\Program.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Consumer\\Program.cs",
+              "RelativeToolTip": "src\\OT.Assessment.Consumer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:46:40.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CasinoWagerBackgroundService.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Consumer\\Services\\CasinoWagerBackgroundService.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.Consumer\\Services\\CasinoWagerBackgroundService.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Consumer\\Services\\CasinoWagerBackgroundService.cs",
+              "RelativeToolTip": "src\\OT.Assessment.Consumer\\Services\\CasinoWagerBackgroundService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:45:58.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.App\\Controllers\\PlayerController.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.App\\Controllers\\PlayerController.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.App\\Controllers\\PlayerController.cs",
+              "RelativeToolTip": "src\\OT.Assessment.App\\Controllers\\PlayerController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAADwvzgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:38:37.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TopSpenderResponse.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.App\\DTOs\\TopSpenderResponse.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.App\\DTOs\\TopSpenderResponse.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.App\\DTOs\\TopSpenderResponse.cs",
+              "RelativeToolTip": "src\\OT.Assessment.App\\DTOs\\TopSpenderResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:48:27.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WagerMessageProcessor.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Consumer\\Services\\WagerMessageProcessor.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.Consumer\\Services\\WagerMessageProcessor.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Consumer\\Services\\WagerMessageProcessor.cs",
+              "RelativeToolTip": "src\\OT.Assessment.Consumer\\Services\\WagerMessageProcessor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:45:19.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CasinoWagerMessage.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Infrastructure\\Contracts\\CasinoWagerMessage.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.Infrastructure\\Contracts\\CasinoWagerMessage.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Infrastructure\\Contracts\\CasinoWagerMessage.cs",
+              "RelativeToolTip": "src\\OT.Assessment.Infrastructure\\Contracts\\CasinoWagerMessage.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:44:30.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CasinoWagerConsumer.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Consumer\\Services\\CasinoWagerConsumer.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.Consumer\\Services\\CasinoWagerConsumer.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Consumer\\Services\\CasinoWagerConsumer.cs",
+              "RelativeToolTip": "src\\OT.Assessment.Consumer\\Services\\CasinoWagerConsumer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:40:31.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.App\\Program.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.App\\Program.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.App\\Program.cs",
+              "RelativeToolTip": "src\\OT.Assessment.App\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:39:05.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RabbitMqPublisher.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.App\\Messaging\\RabbitMqPublisher.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.App\\Messaging\\RabbitMqPublisher.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.App\\Messaging\\RabbitMqPublisher.cs",
+              "RelativeToolTip": "src\\OT.Assessment.App\\Messaging\\RabbitMqPublisher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:37:32.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CasinoWagerRequest.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.App\\DTOs\\CasinoWagerRequest.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.App\\DTOs\\CasinoWagerRequest.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.App\\DTOs\\CasinoWagerRequest.cs",
+              "RelativeToolTip": "src\\OT.Assessment.App\\DTOs\\CasinoWagerRequest.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAiwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:36:28.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AssessmentDbContext.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Infrastructure\\Data\\AssessmentDbContext.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.Infrastructure\\Data\\AssessmentDbContext.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Infrastructure\\Data\\AssessmentDbContext.cs",
+              "RelativeToolTip": "src\\OT.Assessment.Infrastructure\\Data\\AssessmentDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:19:07.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Infrastructure\\Entities\\Player.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.Infrastructure\\Entities\\Player.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Infrastructure\\Entities\\Player.cs",
+              "RelativeToolTip": "src\\OT.Assessment.Infrastructure\\Entities\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:18:10.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CasinoWager.cs",
+              "DocumentMoniker": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Infrastructure\\Entities\\CasinoWager.cs",
+              "RelativeDocumentMoniker": "src\\OT.Assessment.Infrastructure\\Entities\\CasinoWager.cs",
+              "ToolTip": "C:\\Projects_Teneeprasad_Raut\\ot-backend-assessment\\src\\OT.Assessment.Infrastructure\\Entities\\CasinoWager.cs",
+              "RelativeToolTip": "src\\OT.Assessment.Infrastructure\\Entities\\CasinoWager.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T17:17:02.321Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

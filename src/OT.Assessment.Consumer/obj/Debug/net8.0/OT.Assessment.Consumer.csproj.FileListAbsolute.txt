@@ -1,0 +1,5 @@
+C:\Projects\ot-backend-assessment\src\OT.Assessment.Consumer\obj\Debug\net8.0\OT.Assessment.Consumer.csproj.AssemblyReference.cache
+C:\Projects\ot-backend-assessment\src\OT.Assessment.Consumer\obj\Debug\net8.0\OT.Assessment.Consumer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ot-backend-assessment\src\OT.Assessment.Consumer\obj\Debug\net8.0\OT.Assessment.Consumer.AssemblyInfoInputs.cache
+C:\Projects\ot-backend-assessment\src\OT.Assessment.Consumer\obj\Debug\net8.0\OT.Assessment.Consumer.AssemblyInfo.cs
+C:\Projects\ot-backend-assessment\src\OT.Assessment.Consumer\obj\Debug\net8.0\OT.Assessment.Consumer.csproj.CoreCompileInputs.cache

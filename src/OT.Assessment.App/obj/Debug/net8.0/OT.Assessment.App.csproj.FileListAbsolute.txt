@@ -1,0 +1,6 @@
+C:\Projects\ot-backend-assessment\src\OT.Assessment.App\obj\Debug\net8.0\OT.Assessment.App.csproj.AssemblyReference.cache
+C:\Projects\ot-backend-assessment\src\OT.Assessment.App\obj\Debug\net8.0\OT.Assessment.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\ot-backend-assessment\src\OT.Assessment.App\obj\Debug\net8.0\OT.Assessment.App.AssemblyInfoInputs.cache
+C:\Projects\ot-backend-assessment\src\OT.Assessment.App\obj\Debug\net8.0\OT.Assessment.App.AssemblyInfo.cs
+C:\Projects\ot-backend-assessment\src\OT.Assessment.App\obj\Debug\net8.0\OT.Assessment.App.csproj.CoreCompileInputs.cache
+C:\Projects\ot-backend-assessment\src\OT.Assessment.App\obj\Debug\net8.0\OT.Assessment.App.MvcApplicationPartsAssemblyInfo.cache
